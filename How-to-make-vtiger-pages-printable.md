@@ -5,9 +5,9 @@ edit the file
 
 
 add the line 
-> <link rel="stylesheet" href="/print.css" type="text/css" media="print" />
+`<link rel="stylesheet" href="/print.css" type="text/css" media="print" />`
 in the head section  beneath the line:
-> <link rel="stylesheet" href="libraries/jquery/chosen/chosen.css" type="text/css" media="screen" />
+`<link rel="stylesheet" href="libraries/jquery/chosen/chosen.css" type="text/css" media="screen" />`
 
 copy the file print.css from the repository and locate it somewhere on your html directory ( possibly in the root dir as suggested on example above)
 
