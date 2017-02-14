@@ -2,7 +2,8 @@ This css file will make the vtiger system more print friendly.
 
 # Usage
 edit the file 
-layouts/vlayout/modules/Vtiger/Header.tpl
+
+**layouts/vlayout/modules/Vtiger/Header.tpl**
 
 add the line 
 
